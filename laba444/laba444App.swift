@@ -11,7 +11,7 @@ import SwiftUI
 struct laba444App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            PortfolioView()
         }
     }
 }
